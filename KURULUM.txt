@@ -1,0 +1,64 @@
+HEEPS GÖREVLER – iPhone kurulumu
+================================
+
+Bu uygulama Claude'a bağlı değildir. iPhone'unda, ana ekranda kendi simgesiyle
+açılan bir uygulama olur. Görevler yalnızca telefonunda saklanır, internetsiz de çalışır.
+
+iPhone bir web uygulamasını ancak bir internet adresinden kurabildiği için dosyaları
+bir kez ücretsiz bir yere koymak gerekiyor. En kolayı GitHub Pages:
+
+1) Bilgisayardan github.com'a gir, ücretsiz hesap aç.
+2) Sağ üstte "+" > "New repository". Ad: gorevler  ·  "Public" seç  ·  "Create repository".
+3) Açılan sayfada "uploading an existing file" bağlantısına tıkla.
+   Bu klasördeki 7 dosyanın hepsini (index.html, manifest.webmanifest, sw.js,
+   icon-180.png, icon-192.png, icon-512.png, KURULUM.txt) sürükleyip bırak > "Commit changes".
+4) Repository'de "Settings" > soldan "Pages" > "Branch" altında "main" ve "/ (root)" seç > "Save".
+5) 1–2 dakika sonra adresin hazır olur:  https://KULLANICI-ADIN.github.io/gorevler/
+
+iPhone'a kurmak:
+6) Bu adresi iPhone'da SAFARİ ile aç.
+7) Alttaki Paylaş düğmesine (kare + yukarı ok) bas > "Ana Ekrana Ekle" > "Ekle".
+8) Artık ana ekrandaki "Görevler" simgesinden açarsın. Adresi bir daha açman gerekmez.
+
+ÖNEMLİ
+- Uygulamayı hep ana ekrandaki simgeden aç. Safari'deki sekme ile simge ayrı
+  depolama kullanır; görevlerin simgeden açılan uygulamada durur.
+- Görevler yalnızca bu telefonda. Ara sıra "Yedek" > "Yedeği kaydet" ile .json
+  dosyasını iCloud Drive'a kaydet. Telefon değişirse "Yedekten geri yükle" ile geri alırsın.
+- Adres "Public" depoda durur ama içinde senin görevlerin YOKTUR; görevler
+  sadece telefonunda saklanır. Adresi bilen biri yalnızca boş uygulamayı görür.
+
+TAKVİM HATIRLATMASI (bir kerelik, 3 dakika)
+==========================================
+Görevde "Hatırlatma" saatini seçip "Takvime ekle"ye basınca, görev iPhone
+Takvimi'ne alarmlı etkinlik olarak yazılır; bildirimi iPhone'un kendisi verir.
+Bunun için iPhone'da bir kez "Görev Takvime" adlı kestirmeyi kur:
+
+1) Kestirmeler uygulamasını aç > sağ üstte "+".
+2) Üstteki adı "Görev Takvime" yap (tam olarak böyle, büyük/küçük harf dahil).
+3) Alttan "i" (ayrıntılar) > "Paylaşma Sayfasında Göster"i AÇMANA gerek yok;
+   ama "Girdi Al" türü olarak "Metin" seçili olsun. (Kestirme girdisi = Metin)
+4) Şu eylemleri sırayla ekle (arama kutusuna adını yaz):
+   a) "Metni Böl"  -> Kestirme Girdisi'ni  "Yeni Satırlar" ile böl
+   b) "Listeden Öğeyi Al" -> "İlk Öğe"           (bu görevin başlığı)
+   c) "Değişken Ayarla"   -> adı: Başlık
+   d) "Listeden Öğeyi Al" -> "Dizindeki Öğe", dizin: 2   (Bölünmüş Metin'den)
+   e) "Girdiden Tarihleri Al"
+   f) "Değişken Ayarla"   -> adı: Zaman
+   g) "Yeni Etkinlik Ekle":
+        Başlık   = Başlık değişkeni
+        Başlangıç = Zaman,  Bitiş = Zaman
+        "Daha Fazla Göster" > Uyarı = "Etkinlik zamanında"
+5) Bitti. İlk kullanımda iPhone "Takvim'e erişim" izni ister: İzin Ver.
+
+Kestirme kurmak istemezsen: görevde "Kestirme yoksa: .ics dosyası" bağlantısına
+bas > "Dosyalar'a Kaydet" > dosyaya dokun > "Takvime Ekle".
+
+SİMGE ROZETİ
+============
+Uygulamada Ayarlar > "Rozeti aç" > bildirim iznini ver. Ana ekrandaki simgede
+geciken + bugünkü görev sayısı kırmızı rozetle görünür. (Rozet, uygulamayı her
+açışında güncellenir.)
+
+Güncelleme: Yeni bir index.html alırsan aynı depoya yükleyip eskisinin üzerine yaz.
+Uygulama bir sonraki açılışta (internet varken) kendini günceller; görevlerin silinmez.
